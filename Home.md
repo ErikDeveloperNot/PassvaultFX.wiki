@@ -1,6 +1,6 @@
 # Welcome to the PassvaultFX wiki! **UNDER CONSTRUCTION**
 ---
-The PassvaultFX client is a JavaFX GUI application that fronts the [[Passvault application}https://github.com/ErikDeveloperNot/Passvault]] and can run on any system with Java 8 or later installed. Accounts can synced to other systems running PassvaultFX, the [[Passvault command line client|https://github.com/ErikDeveloperNot/Passvault]], or the [[Android client version|https://play.google.com/store/apps/details?id=com.erikdeveloper.passvault]] using either your own sync gateway or a free service sync gateway which will require registering an account on.
+The PassvaultFX client is a JavaFX GUI application that fronts the [[Passvault application|https://github.com/ErikDeveloperNot/Passvault]] and can run on any system with Java 8 or later installed. Accounts can synced to other systems running PassvaultFX, the [[Passvault command line client|https://github.com/ErikDeveloperNot/Passvault]], or the [[Android client version|https://play.google.com/store/apps/details?id=com.erikdeveloper.passvault]] using either your own sync gateway or a free service sync gateway which will require registering an account on.
 
 [Installation](#installation)  
 [[Usage|Usage]]  
