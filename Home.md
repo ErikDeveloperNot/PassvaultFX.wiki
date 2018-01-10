@@ -1,4 +1,4 @@
-# Welcome to the PassvaultFX wiki! **UNDER CONSTRUCTION**
+# Welcome to the PassvaultFX wiki!
 ---
 The PassvaultFX client is a JavaFX GUI application that fronts the [[Passvault application|https://github.com/ErikDeveloperNot/Passvault]] and can run on any system with Java 8 or later installed. Accounts can synced to other systems running PassvaultFX, or with one of the following clients
 * iOS available on the [App Store](https://itunes.apple.com/us/app/passvault-password-manager/id1330943358?ls=1&mt=8)
